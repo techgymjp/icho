@@ -30,6 +30,15 @@
 
 木の上や車の屋根には乗ることができ、そこからジャンプもできます。柵は越えて車道にも出られます。
 
+## 対応言語（15 言語）
+
+日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・中国語（繁体字）・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語。
+
+- 画面の文言は `src/lang/<言語>.js`、遊び方のページは `howto.html`（日本語）と `howto-<言語>.html`
+- 端末の言語で自動選択し、タイトル画面の言語メニューで切り替えられる。URL の `?lang=ko` などでも選べる
+- アラビア語は右から左（`dir="rtl"`）で表示する
+- Android のアプリ名（ホーム画面）は `android/app/src/main/res/values-<言語>/strings.xml`（既定は英語、日本語は `values-ja`）
+
 ## Android アプリ
 
 Capacitor で Android アプリにしています（構成は techgymjp/jet-fighter の `docs/ANDROID_PORTING.md` と同じ）。

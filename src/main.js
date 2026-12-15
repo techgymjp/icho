@@ -1,7 +1,7 @@
 // 外苑いちょう並木　最後の一葉
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { t as tr, LANG, applyStatic, setLang } from './i18n.js';
+import { t as tr, LANG, LANGS, applyStatic, setLang } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
 const rand = (a = 0, b = 1) => a + Math.random() * (b - a);
@@ -2971,9 +2971,14 @@ function mergeStatic() {
   console.log(`mergeStatic: ${before} → ${after} meshes`);
 }
 mergeStatic();
-// 言語：画面の文字を今の言語にし、タイトルの「日本語／English」で切り替えられるようにする
+// 言語：画面の文字を今の言語にし、タイトルの言語メニュー（15 言語）で切り替えられるようにする
 function applyLang() { applyStatic(); syncBgmLabels(); showBest(); }
-document.querySelectorAll('.langBtn').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); setLang(b.dataset.lang); applyLang(); }));
+{
+  const sel = $('langSel');
+  for (const [code, name] of LANGS) sel.add(new Option(name, code));
+  ['click', 'pointerdown', 'mousedown', 'touchstart'].forEach((ev) => sel.addEventListener(ev, (e) => e.stopPropagation()));
+  sel.addEventListener('change', () => { setLang(sel.value); applyLang(); sel.blur(); });
+}
 applyLang();
 frame();
 

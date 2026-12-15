@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8D%82%3C/text%3E%3C/svg%3E">
+<title>Как играть | Аллея гинкго: Последний лист</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;700&family=Noto+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --gold: #ffd84a; --ink: #3a2a08; --paper: #fff9e8; --line: #ead9a4; --muted: #7a6a40; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Noto Sans", system-ui, sans-serif; color: var(--ink); line-height: 1.85;
+    background: linear-gradient(180deg, #f6d561 0%, #fbe9a8 260px, var(--paper) 520px); min-height: 100vh; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { text-align: center; margin-bottom: 28px; }
+  .sub { letter-spacing: .3em; font-size: 13px; color: #8a6500; }
+  h1 { font-family: "Noto Serif", serif; font-size: clamp(28px, 6vw, 42px); margin: 6px 0 0; line-height: 1.25; }
+  h1 span { display: block; font-size: .55em; letter-spacing: .4em; color: #6b5210; }
+  h2 { font-family: "Noto Serif", serif; font-size: 22px; margin: 36px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  section p { margin: 8px 0; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 12px 0; }
+  .over { border-left: 5px solid #d8461e; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { width: 34%; font-weight: 700; }
+  kbd { display: inline-block; padding: 0 7px; border-radius: 5px; border: 1px solid #c9b77a; background: #fffdf3; font-family: inherit; font-size: 13px; box-shadow: 0 1px 0 #c9b77a; }
+  ul { padding-left: 1.2em; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .tips li::marker { content: "🍂 "; }
+  .back { display: inline-block; margin-top: 28px; font-family: "Noto Serif", serif; font-weight: 700; font-size: 18px; padding: 12px 30px; border-radius: 999px;
+    color: var(--ink); text-decoration: none; background: linear-gradient(#ffe57a, #f2b705); box-shadow: 0 4px 16px rgba(242,183,5,.45); }
+  .center { text-align: center; }
+  .note { font-size: 13px; color: var(--muted); }
+  @media (max-width: 560px) { th { width: 40%; } table { font-size: 14px; } }
+  .storeLink { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; padding: 8px 16px; border-radius: 10px; background: #1a1a1a; color: #fff; text-decoration: none; }
+  .storeLink .gp { font-size: 20px; color: #ffd84a; }
+  .storeLink span:last-child { display: flex; flex-direction: column; line-height: 1.2; text-align: left; }
+  .storeLink small { font-size: 11px; opacity: .85; } .storeLink b { font-size: 16px; }
+  .sub { letter-spacing: .08em; } h1 span { letter-spacing: .1em; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="sub">Поздняя осень в токийском парке</div>
+    <h1>Аллея гинкго<span>Последний лист</span></h1>
+    <p>Как играть</p>
+  </header>
+
+  <section>
+    <h2>Что это за игра?</h2>
+    <p>В парке в центре Токио от улицы Аояма-дори до Мемориальной картинной галереи тянется прямая аллея из 146 деревьев гинкго. Золотая листва в самом цвете, но каждый порыв холодного ветра срывает всё больше листьев.</p>
+    <div class="card"><b>Когда дерево начинает увядать, на нём появляется светящийся шар. Это знак. Коснись шара — и дерево снова станет золотым.</b> Шар бывает у корней, на верхушке или посередине ствола. Чтобы до него добраться, прыгай или карабкайся. На здоровых деревьях шаров нет.</div>
+  </section>
+
+  <section>
+    <h2>Цель и конец игры</h2>
+    <div class="card"><b>Не дай последнему листу упасть все 7 дней фестиваля гинкго (один день = одна минута) — и игра пройдена.</b> Твой результат — <b>число деревьев, на которых к концу 7-го дня ещё осталась листва</b> (из 146). Также показывается, сколько листвы осталось на всей аллее по сравнению с порой расцвета.</div>
+    <div class="card over">
+      <ul>
+        <li><b>Когда все деревья лишились листвы</b> — падает последний лист, и приходит зима.</li>
+        <li><b>Когда ты попадаешь под движущуюся машину</b> — по аллее и по Аояма-дори постоянно ездят автомобили.</li>
+      </ul>
+    </div>
+    <p><b>Каждое дерево можно оживить только раз в два дня.</b> Если спасённое дерево снова начинает увядать в тот же или на следующий день, шар не появляется: оживить его пока нельзя. Через два дня снова можно (например, дерево, оживлённое в 1-й день, можно снова оживить с 3-го дня). Не стой на месте — переходи от дерева к дереву.</p>
+  </section>
+
+  <section>
+    <h2>Управление</h2>
+    <table>
+      <tr><th>Ходьба / бег</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> или стрелки (<kbd>↑</kbd> — вперёд). Удерживай, чтобы разогнаться. <kbd>Shift</kbd> — бег<br><span class="note">Телефон: стик в левом нижнем углу</span></td></tr>
+      <tr><th>Камера</th><td>Камера следует за тобой примерно в 8 м позади. Поворачивай её мышью (во время игры курсор скрыт; <kbd>Esc</kbd> — пауза)<br><span class="note">Телефон: веди пальцем по правой части экрана</span></td></tr>
+      <tr><th>Прыжок</th><td>Нажми <kbd>Space</kbd>, чтобы сразу прыгнуть. Удерживай, чтобы подняться выше — на полной силе ты долетишь до верхушек деревьев.<br><span class="note">Телефон: удерживай кнопку «Прыжок»</span></td></tr>
+      <tr><th>Лазание</th><td>Двигайся к стволу, чтобы залезть на него, и от ствола, чтобы спуститься. Удерживай, чтобы лезть быстрее. Во время лазания можно спрыгнуть.</td></tr>
+      <tr><th>Поездка</th><td>Можно стоять на деревьях и на крышах машин. Встань на едущую машину — и она тебя повезёт. Оттуда тоже можно прыгать.</td></tr>
+      <tr><th>Музыка</th><td>Звучит вальс музыкальной шкатулки. Включай и выключай его клавишей <kbd>M</kbd> (или кнопкой на титульном экране и экране паузы).</td></tr>
+      <tr><th>Ловля листьев</th><td>Когда рядом падает лист (круг в центре загорается), кликни (на телефоне — коснись экрана где угодно, кроме стика). Золотой лист идёт за 10.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>День на аллее</h2>
+    <ul>
+      <li>Каждую минуту проходит один день. Вечером низкое солнце просвечивает сквозь деревья, а ночью зажигаются подсветка и фонари.</li>
+      <li>Чем больше листвы на аллее и чем светлее день, тем больше на ней гуляющих. Поздней ночью и ранним утром она почти пуста.</li>
+      <li>Каждое дерево теряет листву в своём темпе, а холодный ветер срывает листья разом.</li>
+      <li>Переходи Аояма-дори по пешеходному переходу, пока для машин горит красный.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Советы</h2>
+    <ul class="tips">
+      <li>Шар светится золотом, когда дерево начинает увядать, и мигает красным, когда на нём остаётся меньше 30 % листвы. На мини-карте в правом верхнем углу поредевшие деревья отмечены красным.</li>
+      <li>Через низкие ограждения можно перешагнуть на дорогу. Берегись машин.</li>
+      <li>Прыгни с крыши припаркованной машины, чтобы подняться чуть выше.</li>
+      <li>На верхушке дерева зажми направление и нажми <kbd>Space</kbd>, чтобы перепрыгнуть на соседнюю верхушку в ту сторону. Продолжай нажимать — и скачи вдоль всей аллеи.</li>
+      <li>В левом нижнем углу показаны fps (кадры в секунду) и уровень качества. Если игра тормозит, качество снижается автоматически. Чтобы сразу начать в лёгком режиме, добавь <kbd>?q=low</kbd> в конец адреса.</li>
+    </ul>
+  </section>
+
+  <!-- web-only -->
+  <div class="center"><a class="storeLink" href="https://play.google.com/store/apps/details?id=jp.techgym.icho" target="_blank" rel="noopener"><span class="gp">▶</span><span><small>Есть версия для Android</small><b>Доступно в Google Play</b></span></a>
+  <p class="note">Google Play и логотип Google Play являются товарными знаками Google LLC.</p></div>
+  <!-- /web-only -->
+  <div class="center"><a class="back" href="./">Вернуться к игре</a></div>
+</main>
+<script>
+  // Inside the app (embed=1) the app shows its own Close button
+  if (/[?&]embed=1/.test(location.search)) document.querySelectorAll('.back').forEach((el) => el.closest('.center').remove());
+</script>
+</body>
+</html>

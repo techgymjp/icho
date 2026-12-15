@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名（日本語の端末） -->
+    <string name="app_name">いちょう並木</string>
+    <string name="title_activity_main">いちょう並木</string>
+</resources>
