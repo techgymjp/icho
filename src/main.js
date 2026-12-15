@@ -2983,4 +2983,4 @@ applyLang();
 frame();
 
 // デバッグ用（ブラウザのコンソールから）
-window.__icho = { renderer, renderInfo: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles }), people, get apexCol() { return apexCol; }, scene, THREE, trees, player, cars, step(dt, n = 1) { for (let i = 0; i < n; i++) step(dt); }, get state() { return state; }, get elapsed() { return elapsed; }, set elapsed(v) { elapsed = v; } };
+window.__icho = { lang(l) { setLang(l); applyLang(); }, gameOver, renderer, renderInfo: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles }), people, get apexCol() { return apexCol; }, scene, THREE, trees, player, cars, step(dt, n = 1) { for (let i = 0; i < n; i++) step(dt); }, get state() { return state; }, get elapsed() { return elapsed; }, set elapsed(v) { elapsed = v; } };
