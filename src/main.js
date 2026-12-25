@@ -2797,14 +2797,17 @@ $('redoWatch').onclick = async () => {
 
 // ---------- シェア ----------
 let lastShareText = '';
-const SHARE_URL = 'https://play.google.com/store/apps/details?id=jp.techgym.icho';
+// シェアする URL は Web 版（GitHub Pages）。共有文の最後に #techgym を付ける（全言語共通）
+const SHARE_URL = 'https://techgymjp.github.io/icho/';
+const SHARE_TAG = '#techgym';
 $('shareBtn').onclick = async () => {
-  const text = lastShareText || tr('share.title');
+  const base = lastShareText || tr('share.title');
+  const text = base.includes(SHARE_TAG) ? base : `${base} ${SHARE_TAG}`;
   const nativeShare = plugin('Share');
   try {
     if (nativeShare) await nativeShare.share({ title: tr('share.title'), text, url: SHARE_URL, dialogTitle: tr('share.dialog') });
-    else if (navigator.share) await navigator.share({ title: tr('share.title'), text, url: location.href });
-    else window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(location.href)}`, '_blank', 'noopener');
+    else if (navigator.share) await navigator.share({ title: tr('share.title'), text, url: SHARE_URL });
+    else window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(SHARE_URL)}`, '_blank', 'noopener');
   } catch (e) { /* キャンセル */ }
 };
 
